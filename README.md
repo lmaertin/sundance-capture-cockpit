@@ -1,3 +1,6 @@
+Achieved as new investigation strategy started here: https://github.com/lmaertin/sundance-legacy-panel-decoder
+
+
 # Capture WebUI
 
 Local web UI for recording panel traffic with sigrok and annotating interactions.
